@@ -1,0 +1,26 @@
+# 💰 Personal Budget Tracker
+
+A lightweight, responsive frontend web application engineered to help users track personal finances, monitor monthly income, log recurring expenses, and calculate active net balances in real-time.
+
+## 🚀 Core Features
+
+* **Dynamic Balance Tracking:** Automatically calculates and updates your total balance as you add incomes or expenses.
+* **Transaction Ledger:** Chronological logging of financial inputs and outputs with description tracking.
+* **Responsive Dashboard Layout:** Modern UI styled for seamless use across mobile, tablet, and desktop screens.
+
+## 🛠️ Built With
+
+* **HTML5:** Semantic document structuring.
+* **CSS3:** Custom responsive layout design and clean element animations.
+* **JavaScript (ES6+):** Pure vanilla JavaScript for dynamic DOM manipulation and functional balance calculations.
+
+## 📦 How to Run Locally
+
+Since this is a client-side frontend web app, you do not need any local servers to preview it:
+
+1. **Clone the Repository:**
+   ```bash
+   git clone https://github.com
+   ```
+2. **Open the Project:**
+   Navigate into the folder and double-click the `index.html` file to launch the dashboard instantly in any modern web browser.
