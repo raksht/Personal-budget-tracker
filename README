@@ -2,7 +2,7 @@
 
 A lightweight, responsive frontend web application engineered to help users track personal finances, monitor monthly income, log recurring expenses, and calculate active net balances in real-time.
 
-## 🚀 Core Features
+### 🚀 Core Features
 
 * **Dynamic Balance Tracking:** Automatically calculates and updates your total balance as you add incomes or expenses.
 * **Transaction Ledger:** Chronological logging of financial inputs and outputs with description tracking.
